@@ -1,0 +1,14 @@
+=== ATBASH RAPORU ===
+
+-- Şifreleme --
+Giriş dosyası  : metin.txt
+Çıkış dosyası  : sifreli.txt
+Süre           : 0.00000570 saniye
+
+-- Şifre Çözme --
+Giriş dosyası  : sifreli.txt
+Çıkış dosyası  : cozulen.txt
+Süre           : 0.00000560 saniye
+
+-- Doğrulama --
+Çözülen metin orijinalle aynı: Evet
