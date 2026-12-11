@@ -1,0 +1,8 @@
+{
+    "kitaplar": [
+        {"isbn": "9780000000001", "ad": "Suç ve Ceza", "yazar": "Fyodor Dostoyevski", "adet": 3, "mevcut": 3},
+        {"isbn": "9780000000002", "ad": "Küçük Prens", "yazar": "Antoine de Saint-Exupéry", "adet": 2, "mevcut": 2},
+        {"isbn": "9780000000003", "ad": "Sefiller", "yazar": "Victor Hugo", "adet": 1, "mevcut": 1}
+    ],
+    "oduncler": []
+}
