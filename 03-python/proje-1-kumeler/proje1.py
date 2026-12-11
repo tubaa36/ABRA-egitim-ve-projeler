@@ -7,6 +7,11 @@ def dosya_oku(dosya_adi):
     with open(dosya_adi, "r", encoding="utf-8") as f:
         veri = json.load(f)
 
+    # Listelerde sadece sayı olmalı (bool da sayı sayılmasın)
+    for x in veri["liste1"] + veri["liste2"]:
+        if isinstance(x, bool) or not isinstance(x, (int, float)):
+            raise ValueError("Listelerde sadece sayı olmalı.")
+
     kume_a = set(veri["liste1"])
     kume_b = set(veri["liste2"])
     return kume_a, kume_b
@@ -45,6 +50,9 @@ def main():
         return
     except KeyError:
         print("Hata: JSON içinde 'liste1' ve 'liste2' anahtarları olmalı.")
+        return
+    except ValueError as e:
+        print("Hata:", e)
         return
 
     # Her işlemi çalıştır ve süresini ölç

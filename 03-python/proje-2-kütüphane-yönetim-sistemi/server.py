@@ -13,6 +13,11 @@ def turkce_kucuk(s):
     return s.replace("I", "ı").replace("İ", "i").lower()
 
 
+def esnek(s):
+    """Aramada ı ve i harflerini aynı sayar (VICTOR ile Victor eşleşsin diye)."""
+    return turkce_kucuk(s).replace("ı", "i")
+
+
 def veri_yukle():
     if not os.path.exists(VERI_DOSYASI):
         return {"kitaplar": [], "oduncler": []}
@@ -42,12 +47,12 @@ def listele(istek):
 
 
 def ara(istek):
-    aranan = turkce_kucuk(str(istek.get("aranan", "")).strip())
+    aranan = esnek(str(istek.get("aranan", "")).strip())
     if not aranan:
         return hata("Aranacak kelimeyi girin.")
     veri = veri_yukle()
     bulunan = [k for k in veri["kitaplar"]
-               if aranan in turkce_kucuk(k["ad"]) or aranan in turkce_kucuk(k["yazar"])]
+               if aranan in esnek(k["ad"]) or aranan in esnek(k["yazar"])]
     return {"basarili": True, "veri": bulunan, "mesaj": f"{len(bulunan)} kitap bulundu."}
 
 
@@ -167,4 +172,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()

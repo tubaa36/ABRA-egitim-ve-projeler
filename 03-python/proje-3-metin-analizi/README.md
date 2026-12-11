@@ -22,3 +22,4 @@ Bu proje, kullanıcıdan alınan veya seçilen bir `.txt` dosyasından okunan me
 1. Terminalde proje klasörünün bulunduğu dizine gidin ve programı çalıştırın:
    ```bash
    python3 proje3.py
+   ```

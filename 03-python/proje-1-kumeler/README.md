@@ -18,3 +18,4 @@ Bu proje, kullanıcıdan alınan bir JSON dosyasındaki iki sayı listesini (`li
 2. Aşağıdaki komutla programı çalıştırın:
    ```bash
    python3 proje1.py
+   ```

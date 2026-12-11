@@ -7,14 +7,14 @@ Toplam kelime sayısı     : 12
 En sık kullanılan kelime : kitap (3 kez)
 Cümle sayısı             : 3
 Ortalama kelime uzunluğu : 4.92
-Analiz süresi            : 0.00610110 saniye
+Analiz süresi            : 0.00115903 saniye
 
 -- Arama --
 Aranan kelime            : kitap
 Eşleşme sayısı           : 3
-Arama süresi             : 0.00006840 saniye
+Arama süresi             : 0.00025514 saniye
 
 -- Değiştirme --
 Yeni kelime              : dergi
 Değiştirilen kelime sayısı: 3
-Değiştirme süresi        : 0.00005880 saniye
+Değiştirme süresi        : 0.00027431 saniye

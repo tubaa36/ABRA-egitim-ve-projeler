@@ -64,6 +64,9 @@ def kelime_degistir(metin, aranan, yeni):
         nonlocal sayac
         if turkce_kucuk(eslesme.group()) == hedef:
             sayac += 1
+            # Orijinal kelime büyük harfle başlıyorsa yeni kelime de öyle başlasın
+            if eslesme.group()[0].isupper():
+                return yeni[:1].upper() + yeni[1:]
             return yeni
         return eslesme.group()
 
@@ -138,4 +141,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()
